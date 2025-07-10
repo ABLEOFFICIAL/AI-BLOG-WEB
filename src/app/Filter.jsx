@@ -82,12 +82,12 @@ const Filter = () => {
             text={blog.text}
             children={
               blog.liked ? (
-                <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2">
+                <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2 cursor-pointer">
                   <img src="/Icon (5).png" className="w-5" />
                   <span className="smallp">{blog.likes}</span>
                 </span>
               ) : (
-                <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2">
+                <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2  cursor-pointer">
                   <img src="/like.png" />
                   <span className="smallp">{blog.likes}</span>
                 </span>

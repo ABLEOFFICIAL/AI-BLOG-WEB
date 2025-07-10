@@ -36,7 +36,7 @@ export default function Navbar() {
         </div>
       </div>
 
-      <div className="h-[81px] px-[80px] bg-[var(--dark-10)] flex justify-center items-center border-t-[1px] border-b-[1px] border-[var(--gray-60)]">
+      <div className="h-[81px] px-[80px] bg-[var(--dark-10)] flex justify-center items-center border-t-[1px] border-b-[1px] border-[var(--dark-15)]">
         <div className="w-[1440px] flex items-center justify-between">
           <img src="/Logo (1) 2.png" alt="Logo" />
           <Navlinks />

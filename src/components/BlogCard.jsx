@@ -32,11 +32,11 @@ const BlogCard = ({
           </div>
           <div className="h-[33px] gap-2 flex items-center">
             <>{children}</>
-            <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2">
+            <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2  cursor-pointer">
               <img src="/icon (6).png" alt="" />
               <span>{comment}</span>
             </span>
-            <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2">
+            <span className="smallp bg-[var(--dark-10)] border-[1px] border-[var(--dark-15)] rounded-[100px] px-3 py-1.5 flex items-center gap-2  cursor-pointer">
               <img src="/icon (7).png" alt="" />
               <span>{share}</span>
             </span>

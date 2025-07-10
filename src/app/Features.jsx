@@ -15,7 +15,7 @@ export const SectionHeader = ({ subtext, title, href, children, h }) => {
           <h4 className="bg-[var(--dark-20)] rounded-sm text-center px-2 py-1 w-max">
             {subtext}
           </h4>
-          <h2>{title}</h2>
+          <h2 className=" max-w-[1100px]">{title}</h2>
         </div>
         {href && (
           <Mybtn
@@ -108,7 +108,7 @@ const Features = () => {
                   </span>
                 </div>
               </div>
-              <div className="w-[807px] h-full  pt-[60px] pl-[60px] grid grid-cols-2 gap-5 border-l-[1px] border-l-[var(--dark-15)]">
+              <div className="w-[807px] h-full  pt-[60px] pl-[60px] grid grid-cols-2 gap-5  border-l-[1px] border-l-[var(--dark-15)]">
                 {feature.grid.map((box, idx) => {
                   return (
                     <Card key={idx}>
